@@ -1,5 +1,7 @@
 # AI PM Workshop — Minimal React + Express + Sequelize template
 
+[![Deploy on Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/YuliyaAdarchanka/ai-pm-course-lesson1-1-workshop)
+
 This minimal template uses React (Vite) for the frontend, Node/Express for the backend, and Sequelize for database access. It is configured to use SQLite for local development (no DB to install) and Postgres on Render (free tier). The project is small and easy to extend for prototypes.
 
 **Stack**
